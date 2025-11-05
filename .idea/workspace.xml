@@ -44,6 +44,7 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.moy.executor": "Run",
     "Python.test_moy.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -98,12 +99,77 @@
       <option name="project" value="LOCAL" />
       <updated>1762333186780</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="pass">
+      <option name="closed" value="true" />
+      <created>1762333354627</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1762333354627</updated>
+    </task>
+    <task id="LOCAL-00005" summary="pass">
+      <option name="closed" value="true" />
+      <created>1762334053946</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1762334053946</updated>
+    </task>
+    <task id="LOCAL-00006" summary="pass">
+      <option name="closed" value="true" />
+      <created>1762334214753</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1762334214753</updated>
+    </task>
+    <task id="LOCAL-00007" summary="failed">
+      <option name="closed" value="true" />
+      <created>1762334409690</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1762334409690</updated>
+    </task>
+    <task id="LOCAL-00008" summary="failed">
+      <option name="closed" value="true" />
+      <created>1762334595531</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1762334595531</updated>
+    </task>
+    <task id="LOCAL-00009" summary="failed">
+      <option name="closed" value="true" />
+      <created>1762334959701</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1762334959701</updated>
+    </task>
+    <task id="LOCAL-00010" summary="pass">
+      <option name="closed" value="true" />
+      <created>1762334977342</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1762334977342</updated>
+    </task>
+    <task id="LOCAL-00011" summary="pass">
+      <option name="closed" value="true" />
+      <created>1762335650472</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1762335650472</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="first commit" />
     <MESSAGE value="fail" />
+    <MESSAGE value="failed" />
     <MESSAGE value="pass" />
     <option name="LAST_COMMIT_MESSAGE" value="pass" />
   </component>
